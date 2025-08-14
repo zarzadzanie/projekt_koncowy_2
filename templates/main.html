@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Projekt końcowy VOL2</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<h1>Konkurs matematyczny</h1>
+<form method="POST">
+<label>Podaj nick by zacząć konkurs:</label>
+    <input type="text" name="nick" required>
+    <button type="submit">Start</button>
+</form>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<details>
+    <summary>Tablica wyników:</summary>
+    <ol>
+        {% for el in topka %}
+            <li>{{ el["nick"] }} - {{ el["wynik"] }}</li>
+        {% endfor %}
+    </ol>
+</details>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<details>
+    <summary>Archiwum:</summary>
+    <ul>
+        {% for el in topka %}
+            <li>nick: {{ el["nick"] }}</li>
+            <li>wynik: {{ el["wynik"]}}</li>
+            <li>{{ el["pytanie_1"] }}</li>
+            <li>{{ el["pytanie_2"] }}</li>
+            <li>{{ el["pytanie_3"] }}</li>
+            <li>{{ el["pytanie_4"] }}</li>
+            <li id="archiwum">{{ el["pytanie_5"] }}</li>
+        {% endfor %}
+    </ul>
+</details>
+</body>
+</html>

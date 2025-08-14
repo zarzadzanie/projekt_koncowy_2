@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Projekt końcowy VOL2</title>
+        <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<h2>Gratulacje, {{ nick }}</h2>
+<p>Twój wynik: {{ wynik }}/5</p>
+<h3>Twoje odpowiedzi:</h3>
+<ul>
+    <li>{{ odpowx["pytanie_1"] }}</li>
+    <li>{{ odpowx["pytanie_2"] }}</li>
+    <li>{{ odpowx["pytanie_3"] }}</li>
+    <li>{{ odpowx["pytanie_4"] }}</li>
+    <li>{{ odpowx["pytanie_5"] }}</li>
+</ul>
+<p><a href="{{ url_for('bpx.strona_glowna') }}">Strona główna</a></p>
+</body>
+</html>

@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Projekt końcowy VOL2</title>
+        <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<h2>Pytanie {{ nr }} z 5.</h2>
+<p>Obecny wynik: {{ wynik }}</p>
+<p>Oblicz: {{ dzialaniex }}</p>
+<form method="POST">
+    <input type="number" name="odpowiedz" required>
+    <button type="submit">Dalej</button>
+</form>
+</body>
+</html>
